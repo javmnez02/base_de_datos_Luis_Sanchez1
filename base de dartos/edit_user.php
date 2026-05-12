@@ -1,4 +1,4 @@
-edit_user.php
+
 <?php
 include("connection.php");
 $con=connection();

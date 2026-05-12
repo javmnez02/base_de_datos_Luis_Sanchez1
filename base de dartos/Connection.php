@@ -1,4 +1,3 @@
-Conection.php
 <?php
 function connection(){
 $host = "localhost";
